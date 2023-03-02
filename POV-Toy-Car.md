@@ -1,3 +1,0 @@
-Wouldn't it be cool to be able to see from the point of view of a small car, either remote controlled or hotwheels based? I think so too! The goal of this project is to create a web interface for viewing a camera feed from a tiny camera. Then the camera can be placed on an RC car and the camera feed can be viewed from a phone or computer.
-
-I think an attainable goal would be to get this working on a raspberry pi pico with wifi to send a camera feed to a web interface. This device would then be easily mountable on a medium sized RC car. Given this goes well and I have more time I would like to integrate the camera and raspberry pi more closely to fit into a smaller car.
